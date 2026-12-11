@@ -1,0 +1,17 @@
+# File konfigurasi rahasia
+config/koneksi.php
+.env
+
+# Database lokal
+*.sql
+
+# File upload siswa dan QR Code
+uploads/*
+!uploads/.gitkeep
+
+# Cache QR Code
+qrcode/cache/*
+!qrcode/cache/.gitkeep
+
+# Library Composer
+vendor/
